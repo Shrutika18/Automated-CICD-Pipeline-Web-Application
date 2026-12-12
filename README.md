@@ -1,5 +1,8 @@
 # 🚀 Automated CI/CD Pipeline for Containerized Web Application Deployment
 
+![Uploading image.png…]()
+
+
 ## 📌 Project Overview
 
 This project demonstrates the implementation of an automated CI/CD pipeline using Jenkins, GitHub, Docker, and AWS EC2.
