@@ -1,6 +1,6 @@
 # 🚀 Automated CI/CD Pipeline for Containerized Web Application Deployment
 
-![Uploading image.png…]()
+<img width="1536" height="1024" alt="Automated CI_CD Pipeline Architecture" src="https://github.com/user-attachments/assets/4daecf08-8233-4247-b3f6-152c75e5a470" />
 
 
 ## 📌 Project Overview
